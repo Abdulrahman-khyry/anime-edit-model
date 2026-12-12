@@ -1,0 +1,12 @@
+.env
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.joblib
+checkpoints/
+outputs/
+adapter/
+__pycache__/
+.ipynb_checkpoints/
